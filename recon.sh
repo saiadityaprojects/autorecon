@@ -2,7 +2,7 @@
 
 # ============================================================
 #  AutoRecon - Automated Website Reconnaissance Tool
-#  Created by: Sai Aditya | Anonymous India Internship
+#  Created by: Sai Aditya
 #  AI-Assisted Development: Claude (Anthropic)
 #  Version: 1.0 | March 2026
 # ============================================================
