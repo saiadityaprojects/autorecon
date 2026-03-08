@@ -21,7 +21,6 @@ banner() {
     echo -e "${BLUE}"
     echo "  ╔═══════════════════════════════════════════════════╗"
     echo "  ║          AutoRecon v1.0 - By Sai Aditya           ║"
-    echo "  ║     Anonymous India Ethical Hacking Internship    ║"
     echo "  ║   AI-Assisted Tool | Subfinder+Amass+Httprobe     ║"
     echo "  ╚═══════════════════════════════════════════════════╝"
     echo -e "${NC}"
